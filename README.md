@@ -1,0 +1,2 @@
+# love-inisial-O
+:O
